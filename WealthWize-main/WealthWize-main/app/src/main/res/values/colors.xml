@@ -1,0 +1,11 @@
+<resources>
+    <color name="primary">#4A148C</color>          <!-- deep purple -->
+    <color name="primary_dark">#2E0A4E</color>
+    <color name="accent">#FFD700</color>           <!-- gold -->
+    <color name="background">#F3E5F5</color>       <!-- light lavender -->
+    <color name="surface">#FFF8E1</color>          <!-- warm cream -->
+    <color name="on_surface">#1A001A</color>       <!-- almost black purple -->
+    <color name="text_secondary">#4E0034</color>
+    <color name="gold_border">#FFD700</color>
+    <color name="error">#D32F2F</color>
+</resources>
